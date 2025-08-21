@@ -123,7 +123,7 @@ La app abrirá en el menú principal. Puedes:
 ---
 
 ## Créditos
-- Proyecto desarrollado por Andrew3014
+- Proyecto desarrollado por Andrew Elliot Aguila Vocal
 - Basado en Flutter y PocketBase
 
 ---
