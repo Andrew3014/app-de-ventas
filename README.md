@@ -125,7 +125,3 @@ La app abrirá en el menú principal. Puedes:
 ## Créditos
 - Proyecto desarrollado por Andrew Elliot Aguila Vocal
 - Basado en Flutter y PocketBase
-
----
-
-¡Listo! Ahora puedes subir este README a tu repositorio y compartir tu app de ventas.
